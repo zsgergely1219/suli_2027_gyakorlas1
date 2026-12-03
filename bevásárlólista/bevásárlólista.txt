@@ -1,3 +1,5 @@
 ringló
 sárgadinnye
 kenyér
+lapos
+kerek

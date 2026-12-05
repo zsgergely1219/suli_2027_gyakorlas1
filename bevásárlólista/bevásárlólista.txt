@@ -1,8 +1,13 @@
 ringló
 sárgadinnye
 kenyér
+main
 üres
 lapos
 kerek
  valami
 izé
+
+szappan
+valami
+feature4
